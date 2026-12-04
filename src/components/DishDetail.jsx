@@ -27,6 +27,10 @@ function Photo({ src, alt }) {
 
 export default function DishDetail({ dish, onBack }) {
   const { recipe } = dish
+  const recipeMeta = [
+    recipe.serves && `Serves ${recipe.serves}`,
+    recipe.time,
+  ].filter(Boolean).join(' · ')
 
   return (
     <main className="flex-1 w-full max-w-5xl mx-auto px-page-margin pt-lg pb-2xl flex flex-col gap-xl desktop:pt-2xl">
@@ -64,9 +68,11 @@ export default function DishDetail({ dish, onBack }) {
       <article className="bg-surface-container-low border border-outline-variant rounded-md p-lg flex flex-col gap-lg desktop:p-xl">
         <header className="flex items-baseline justify-between border-b border-outline-variant pb-sm">
           <h2 className="font-title text-title-md text-on-surface">Recipe</h2>
-          <span className="font-label text-label-sm text-on-surface-variant tabular-nums">
-            Serves {recipe.serves} · {recipe.time}
-          </span>
+          {recipeMeta && (
+            <span className="font-label text-label-sm text-on-surface-variant tabular-nums">
+              {recipeMeta}
+            </span>
+          )}
         </header>
 
         <div className="flex flex-col gap-lg desktop:grid desktop:grid-cols-2 desktop:gap-2xl desktop:items-start">

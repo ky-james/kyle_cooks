@@ -4,7 +4,7 @@
 // blurb:   the one-line description shown in the menu list
 // photo:   a web address, or a file in /public (e.g. "/images/chicken-gnocchi-soup.jpg").
 //          If it's empty or fails to load, a camera placeholder shows instead.
-// flags:   see src/components/Flags.jsx (it, us, mx, vn, cn, jp, gr)
+// flags:   see src/components/Flags.jsx (it, fr, us, mx, vn, cn, jp, gr)
 // Ingredient tastes: any of umami, salty, sour, sweet, bitter.
 
 export const dishes = [
@@ -74,5 +74,64 @@ export const dishes = [
       notes: 'Use a thermometer to check the pork at its thickest point.',
     },
   },
-
+  {
+    id: 'crispy-skin-on-chicken-thighs-and-roast-baby-potatoes',
+    name: 'Crispy Skin-On Chicken Thighs + Roast Baby Potatoes',
+    section: 'Mains',
+    cuisine: 'French technique · Northern/Eastern European flavours · modern home cooking',
+    flags: ['fr'],
+    photo: '/images/crispy-skin-on-chicken-thighs-and-roast-baby-potatoes.jpg',
+    blurb: 'Cold-pan crisped chicken thighs with golden roast potatoes and fresh dill.',
+    description:
+      'French-style cold-pan rendering meets Northern and Eastern European flavors, finished with fresh dill.',
+    recipe: {
+      time: '35 min',
+      ingredients: [
+        { text: 'Skin-on, bone-in chicken thighs, patted dry and salted', tastes: ['umami'] },
+        { text: 'Baby potatoes, halved', tastes: ['sweet'] },
+        { text: 'Fresh dill, chopped', tastes: ['bitter'] },
+        { text: 'Salt and pepper', tastes: ['salty'] },
+      ],
+      steps: [
+        'Pat the thighs dry and salt them. Place skin-side down in a cold pan with no oil. Heat to medium and cook undisturbed for 20–25 minutes, until the fat renders and the skin is deep golden and crisp. Flip for the last few minutes, until cooked through.',
+        'Meanwhile, heat the oven to 425°F. Roast the halved potatoes cut-side down on a sheet pan for about 30 minutes, until the cut faces are crisp.',
+        'Toss the chopped dill over the potatoes after roasting; it burns if added before they go in the oven.',
+      ],
+      notes:
+        'Save the bones in a freezer bag for stock, re-crisp leftover skin in the oven, and save the rendered fat for your next cook. Cook chicken to at least 165°F.',
+    },
+  },
+  {
+    id: 'french-green-lentil-stew-with-tofu-and-feta',
+    name: 'French Green Lentil Stew with Tofu & Feta',
+    section: 'Mains',
+    cuisine:
+      'French (the lentils) · Mediterranean/Middle Eastern (the spice paste) · Greek (the feta) — a modern fusion',
+    flags: ['fr', 'gr'],
+    photo: '/images/french-green-lentil-stew-with-tofu-and-feta.jpg',
+    blurb: 'Puy-style lentils in a warm spice paste, topped with golden tofu and tangy feta.',
+    description:
+      'French green lentils hold their shape in a fragrant spice paste, with tofu for body and Greek feta for salt and tang.',
+    recipe: {
+      time: '40 min',
+      ingredients: [
+        { text: 'About 1 cup French green lentils, rinsed', tastes: ['umami'] },
+        { text: 'Potatoes, diced; bell peppers, chopped; 1 can crushed tomatoes', tastes: ['sweet'] },
+        {
+          text: 'Spice paste: coriander, fennel, anise, white pepper, chili, garlic, lemon zest',
+          tastes: [],
+        },
+        { text: 'Oil, for blooming the spice paste', tastes: [] },
+        { text: 'Water or stock, enough to cover', tastes: [] },
+        { text: 'Firm tofu, cubed; feta, crumbled', tastes: ['salty'] },
+        { text: 'Smoked paprika and lemon juice, to finish', tastes: ['sour'] },
+      ],
+      steps: [
+        'Grind the coriander, fennel, anise, white pepper, chili, garlic, and lemon zest into a spice paste. Bloom it in oil until fragrant.',
+        'Add the potatoes, bell peppers, tomatoes, and lentils. Pour in enough water or stock to cover and simmer for 25–30 minutes, until the lentils are tender but still hold their shape.',
+        'While the stew simmers, sear the tofu until golden at the edges.',
+        'Finish the stew with smoked paprika and a squeeze of lemon. Serve topped with the tofu and crumbled feta.',
+      ],
+    },
+  },
 ]

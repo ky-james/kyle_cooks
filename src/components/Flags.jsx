@@ -9,6 +9,13 @@ const FLAGS = {
       <rect x="16" width="8" height="16" fill="#CE2B37" />
     </>
   ),
+  fr: (
+    <>
+      <rect width="8" height="16" fill="#0055A4" />
+      <rect x="8" width="8" height="16" fill="#FFFFFF" />
+      <rect x="16" width="8" height="16" fill="#EF4135" />
+    </>
+  ),
   us: (
     <>
       <rect width="24" height="16" fill="#FFFFFF" />

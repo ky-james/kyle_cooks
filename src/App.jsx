@@ -8,6 +8,7 @@ import { dishes } from './data/dishes.js'
 export default function App() {
   const [tab, setTab] = useState('menu') // 'menu' | 'pantry'
   const [dishId, setDishId] = useState(null) // which dish is open (null = show the list)
+  const [countryFilter, setCountryFilter] = useState(null)
   const menuScrollPosition = useRef(0)
 
   const dish = dishes.find((d) => d.id === dishId)
@@ -34,7 +35,14 @@ export default function App() {
   } else if (dish) {
     screen = <DishDetail dish={dish} onBack={() => setDishId(null)} />
   } else {
-    screen = <MenuList dishes={dishes} onSelect={openDish} />
+    screen = (
+      <MenuList
+        dishes={dishes}
+        onSelect={openDish}
+        countryFilter={countryFilter}
+        onCountryFilterChange={setCountryFilter}
+      />
+    )
   }
 
   return (
@@ -43,7 +51,7 @@ export default function App() {
         {screen}
       </div>
       <footer className="w-full max-w-[42rem] mx-auto px-page-margin py-lg border-t border-outline-variant text-center">
-        <p className="font-label text-label-sm text-on-surface-variant">Made by Kyle James ❤️</p>
+        <p className="font-label text-label-sm text-on-surface-variant">Cooked ❤️ with by Kyle James</p>
       </footer>
       <BottomNav active={tab} onChange={changeTab} />
     </div>
