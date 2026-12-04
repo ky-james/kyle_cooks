@@ -7,6 +7,8 @@
 // flags:   see src/components/Flags.jsx (it, fr, us, mx, vn, cn, jp, gr)
 // Ingredient tastes: any of umami, salty, sour, sweet, bitter.
 
+const publicImage = (filename) => `${import.meta.env.BASE_URL}images/${filename}`
+
 export const dishes = [
   // ───────── Soups ─────────
   {
@@ -15,7 +17,7 @@ export const dishes = [
     section: 'Soups',
     cuisine: 'Italian-American',
     flags: ['it', 'us'],
-    photo: '/images/chicken-gnocchi-soup.jpg',
+    photo: publicImage('chicken-gnocchi-soup.jpg'),
     blurb: 'Creamy potato gnocchi, shredded chicken & wilted spinach.',
     description:
       'Creamy, cozy weeknight soup with pillowy potato gnocchi, shredded chicken, and wilted spinach.',
@@ -49,7 +51,7 @@ export const dishes = [
     section: 'Mains',
     cuisine: 'Italian-American',
     flags: ['it', 'us'],
-    photo: '/images/italian-pork-chops-and-vegetables.jpg',
+    photo: publicImage('italian-pork-chops-and-vegetables.jpg'),
     blurb: 'Italian-seasoned pork chops with sweet potato, mushrooms, onion & spinach.',
     description:
       'Herb-seasoned pork chops served with roasted sweet potato and sautéed mushrooms, onion, and spinach.',
@@ -80,7 +82,7 @@ export const dishes = [
     section: 'Mains',
     cuisine: 'French technique · Northern/Eastern European flavours · modern home cooking',
     flags: ['fr'],
-    photo: '/images/crispy-skin-on-chicken-thighs-and-roast-baby-potatoes.jpg',
+    photo: publicImage('crispy-skin-on-chicken-thighs-and-roast-baby-potatoes.jpg'),
     blurb: 'Cold-pan crisped chicken thighs with golden roast potatoes and fresh dill.',
     description:
       'French-style cold-pan rendering meets Northern and Eastern European flavors, finished with fresh dill.',
@@ -108,7 +110,7 @@ export const dishes = [
     cuisine:
       'French (the lentils) · Mediterranean/Middle Eastern (the spice paste) · Greek (the feta) — a modern fusion',
     flags: ['fr', 'gr'],
-    photo: '/images/french-green-lentil-stew-with-tofu-and-feta.jpg',
+    photo: publicImage('french-green-lentil-stew-with-tofu-and-feta.jpg'),
     blurb: 'Puy-style lentils in a warm spice paste, topped with golden tofu and tangy feta.',
     description:
       'French green lentils hold their shape in a fragrant spice paste, with tofu for body and Greek feta for salt and tang.',
